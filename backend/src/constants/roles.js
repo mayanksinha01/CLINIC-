@@ -1,0 +1,5 @@
+module.exports = {
+  PATIENT: 'PATIENT',
+  DOCTOR: 'DOCTOR',
+  SUPERVISOR: 'SUPERVISOR'
+};
